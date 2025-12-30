@@ -1,2 +1,4 @@
 # Microsoft_Activation
-Microsoft Office Activation and more.....
+### This script is hosted on https://get.activated.win for https://massgrave.dev
+
+### Having trouble launching this script? Check https://massgrave.dev for help.
